@@ -78,7 +78,7 @@ void variableDeclarations()
     int month = 6;
     int day = 29;
 
-    float pi = 3.14;
+    float pi = 3.14f;
     float time = 12.5f;
     float temperature = 25.0f;
 
@@ -211,9 +211,9 @@ bool hasStudentPassed(char score)
 /*
  9)
  */
-unsigned int power(int base, int exponent)
+int power(int base, int exponent)
 {
-    unsigned int result = 1;
+    int result = 1;
     for(int i = 0; i < exponent; ++i)
     {
         result *= base;
